@@ -1,9 +1,9 @@
 # Hi, I'm Manjeet Ahuja 👋
 
-WordPress & full-stack web developer with 5+ years of experience building fast, SEO-friendly websites and e-commerce stores. Founder of **Vyuha Systems**, a business-systems, web engineering and AI automation consultancy based in Rajkot, India. Currently E-Commerce & Web Operations Lead at Merano International.
+Hi, I'm Manjeet Ahuja — WordPress & full-stack web developer (PHP, JavaScript, Next.js) with technical SEO and e-commerce operations experience. Full-Stack Web Developer at Starpack Overseas. Based in Rajkot, India, relocating to Brisbane, Australia (subclass 482 sponsorship). Open to web developer / WordPress / SEO roles in Brisbane & SEQ, and remote roles worldwide.
 
 ### 🛠️ Skills
-- **Languages:** PHP, JavaScript, TypeScript, HTML, CSS, MySQL
+- **Languages:** PHP, JavaScript, HTML, CSS, MySQL
 - **WordPress:** custom themes and plugins, Elementor, Core Web Vitals optimisation
 - **SEO & analytics:** Google Search Console, GA4, Semrush, Ahrefs
 - **E-commerce & operations:** store setup, marketplace operations, digital marketing
